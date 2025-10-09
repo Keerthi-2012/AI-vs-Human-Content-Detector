@@ -110,4 +110,4 @@ This project can be run in:
 Google Colab (Recommended) → Run interactively with no setup.
 ### Deployment Link:
 ```
-https://1e2cc6766d25ee6cc7.gradio.live
+https://huggingface.co/spaces/satyahaha/B2B
